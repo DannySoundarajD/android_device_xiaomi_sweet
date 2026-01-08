@@ -100,3 +100,12 @@ PRODUCT_PACKAGES += \
 
 # Call the proprietary setup
 $(call inherit-product, vendor/xiaomi/sweet/sweet-vendor.mk)
+
+
+# -------------------------------------------------
+# Android 16 cleanup – deprecated Lineage packages
+# -------------------------------------------------
+PRODUCT_PACKAGES -= \
+    LineageBlackTheme \
+    apns-conf.xml \
+    wpa_supplicant.conf
