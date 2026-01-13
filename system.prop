@@ -1,0 +1,5 @@
+persist.vendor.camera.miui.enable=1
+persist.vendor.camera.HAL3.enabled=1
+persist.vendor.camera.vendor_tag.enable=1
+persist.vendor.camera.xiaomi.tag.enable=1
+persist.vendor.camera.role.enable=1
